@@ -11,7 +11,7 @@ server.listen(1)
 print("Echo Server is waiting for connection...")
 
 conn, addr = server.accept()
-print("Connected by:", addr)
+print("Connected bytion:", addr)
 
 while True:
     data = conn.recv(1024)
